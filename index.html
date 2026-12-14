@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1730">
+  <meta name="description" content="Dioniyoga Pratama — Young Leader, Organization Builder, Project Director, and Youth Advocate.">
+  <meta property="og:title" content="Dioniyoga Pratama | Personal Portfolio">
+  <meta property="og:description" content="Build to Become, Born to Impact.">
+  <title>Dioniyoga Pratama — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b1730;--navy2:#122344;--gold:#c9a96e;--paper:#f6f5f1;--ink:#172238;--muted:#697386;--line:#e5e2da;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 48px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(11,23,48,.96);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:.08em;font-size:.88rem}.brand span{color:var(--gold)}
+    .nav-links{display:flex;gap:27px;font-size:.85rem;color:#d8deea}.nav-links a:hover{color:var(--gold)}.menu-btn{display:none;background:none;border:0;color:white;font-size:1.5rem}
+    .hero{background:radial-gradient(circle at 80% 20%,#243a60 0,transparent 34%),linear-gradient(120deg,var(--navy),#101f3b);color:white;padding:112px 0 104px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:70px;align-items:center}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;font-weight:700}
+    h1,h2,h3{margin-top:0}h1{font:600 clamp(3rem,7vw,5.7rem)/1.05 "Playfair Display",serif;margin:20px 0}.hero h1 span{color:var(--gold)}
+    .hero-copy{max-width:640px;color:#c8d0df;font-size:1.05rem}.tagline{font:500 1.2rem "Playfair Display",serif;color:#f0dfbf;margin:24px 0 30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:3px;font-weight:700;font-size:.85rem;transition:.2s}
+    .btn-primary{background:var(--gold);color:#101a2b}.btn-primary:hover{background:#dfc18a;transform:translateY(-2px)}.btn-outline{border:1px solid #71809a;color:white}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+    .profile-card{border:1px solid rgba(201,169,110,.5);padding:12px;transform:rotate(2deg);max-width:310px;margin-left:auto}
+    .profile-placeholder{aspect-ratio:4/5;background:linear-gradient(145deg,#314665,#172743);display:flex;align-items:center;justify-content:center;text-align:center;color:#d7dfeb;padding:24px;font-size:.9rem}
+    .profile-placeholder strong{display:block;font:500 2.3rem "Playfair Display",serif;color:var(--gold);margin-bottom:8px}
+    .profile-caption{padding:12px 5px 3px;color:#cbd3e1;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+    section{padding:88px 0}.section-head{max-width:650px;margin-bottom:38px}.section-kicker{color:#9a7943;text-transform:uppercase;letter-spacing:.17em;font-size:.7rem;font-weight:700}
+    h2{font:600 clamp(2rem,4vw,3rem)/1.15 "Playfair Display",serif;margin:12px 0 16px;color:var(--navy)}.lead{color:var(--muted);font-size:1rem}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:65px}.values{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .value{background:white;border:1px solid var(--line);padding:20px}.value b{display:block;color:var(--navy);margin-bottom:5px}.value small{color:var(--muted)}
+    .dark-section{background:var(--navy);color:white}.dark-section h2{color:white}.dark-section .lead{color:#b9c3d4}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}.stat{border-top:1px solid #53617a;padding-top:18px}.stat strong{display:block;color:var(--gold);font:600 2rem "Playfair Display",serif}.stat span{font-size:.82rem;color:#c1cada}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;min-height:220px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #17223812}
+    .card .number{color:#a17e45;font-size:.72rem;letter-spacing:.14em;font-weight:700}.card h3{font:600 1.3rem "Playfair Display",serif;color:var(--navy);margin:15px 0 8px}.card p{font-size:.88rem;color:var(--muted);margin:0 0 18px}.card .meta{margin-top:auto;color:#9a7943;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+    .timeline{border-left:1px solid #cbb991;margin-left:8px;padding-left:28px}.timeline-item{position:relative;padding:0 0 30px}.timeline-item:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);left:-34px;top:8px}.timeline-item h3{font-size:1rem;margin:0 0 4px;color:var(--navy)}.timeline-item p{margin:0;color:var(--muted);font-size:.88rem}.timeline-item small{color:#9a7943;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .insight{background:#ece9e1}.insight-box{background:white;padding:34px;border-left:3px solid var(--gold);max-width:780px}.insight-box p{font:500 1.5rem/1.45 "Playfair Display",serif;color:var(--navy);margin:0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact-list{display:grid;gap:12px}.contact-link{padding:15px 18px;border:1px solid var(--line);background:white;font-size:.9rem}.contact-link span{color:var(--muted);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+    footer{background:#071124;color:#9ba7ba;padding:28px 0;font-size:.78rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .note{font-size:.78rem;color:var(--muted);margin-top:22px}.gold{color:var(--gold)}
+    @media(max-width:800px){.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:20px 24px;flex-direction:column;gap:16px}.nav-links.open{display:flex}.menu-btn{display:block}.hero{padding:75px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:38px}.profile-card{margin:0;max-width:250px}.cards{grid-template-columns:repeat(2,1fr)}section{padding:65px 0}}
+    @media(max-width:520px){.container{width:min(100% - 34px,1120px)}.cards,.stats,.values{grid-template-columns:1fr}.hero h1{font-size:3.25rem}.hero{padding:65px 0}.profile-card{max-width:210px}.insight-box{padding:24px}.insight-box p{font-size:1.25rem}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">DIONIYOGA<span>.</span></a>
+      <button class="menu-btn" aria-label="Buka navigasi" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#leadership">Leadership</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Personal Portfolio & Digital Repository</div>
+        <h1>Dioniyoga<br><span>Pratama.</span></h1>
+        <p class="tagline">Build to Become, Born to Impact.</p>
+        <p class="hero-copy">Saya percaya bahwa kepemimpinan bukan hanya tentang posisi, tetapi tentang kemampuan membangun ruang, menggerakkan kolaborasi, dan menghadirkan dampak yang berarti.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#about">EXPLORE MY JOURNEY</a>
+          <a class="btn btn-outline" href="#projects">VIEW PROJECTS</a>
+        </div>
+      </div>
+      <div>
+        <div class="profile-card">
+          <div class="profile-placeholder"><div><strong>DP</strong>Tambahkan foto profil profesional di sini</div></div>
+          <div class="profile-caption">Leadership · Collaboration · Impact</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="section-kicker">01 — About Me</div>
+          <h2>Building ideas into meaningful impact.</h2>
+          <p class="lead">Saya adalah mahasiswa dan penggerak kepemudaan yang memiliki minat pada pengembangan organisasi, manajemen proyek, kemitraan strategis, pendidikan, serta pemberdayaan generasi muda.</p>
+          <p>Melalui berbagai ruang organisasi dan kolaborasi, saya terus belajar mengubah gagasan menjadi inisiatif yang terarah, membangun tim, dan menciptakan kesempatan bagi lebih banyak anak muda untuk berkembang.</p>
+          <p class="note">Profil ini merupakan ringkasan perjalanan. Detail pengalaman, periode, dan pencapaian akan diperbarui berdasarkan dokumentasi yang terverifikasi.</p>
+        </div>
+        <div class="values">
+          <div class="value"><b>Leadership</b><small>Membangun arah, kepercayaan, dan kapasitas tim.</small></div>
+          <div class="value"><b>Collaboration</b><small>Menghubungkan orang, gagasan, dan peluang.</small></div>
+          <div class="value"><b>Execution</b><small>Menerjemahkan strategi menjadi aksi nyata.</small></div>
+          <div class="value"><b>Social Impact</b><small>Mendorong kontribusi yang relevan dan berkelanjutan.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="leadership">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">02 — Leadership & Organizations</div>
+          <h2>Spaces where I learn, lead, and contribute.</h2>
+          <p class="lead">Beberapa ruang organisasi dan komunitas yang menjadi bagian dari perjalanan kepemimpinan saya.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="number">01 / UNIVERSITY</div><h3>President — MNCU Nation</h3><p>Mengembangkan komunitas mahasiswa, kolaborasi, dan inisiatif pengembangan talenta di MNC University.</p><div class="meta">MNC University</div></article>
+          <article class="card"><div class="number">02 / YOUTH ORGANIZATION</div><h3>Founder — The Arete Generation</h3><p>Menginisiasi organisasi kepemudaan yang berfokus pada kapasitas, kepemimpinan, representasi, dan pemberdayaan pemuda.</p><div class="meta">TAG</div></article>
+          <article class="card"><div class="number">03 / CHILD PARTICIPATION</div><h3>Former Chairman — Forum Anak DKI Jakarta</h3><p>Pengalaman dalam ruang partisipasi anak dan advokasi isu anak di tingkat daerah.</p><div class="meta">Youth Advocacy</div></article>
+          <article class="card"><div class="number">04 / STUDENT LEADERSHIP</div><h3>Former Chairman — OSIS SMAN 20 Jakarta</h3><p>Mengembangkan pengalaman awal dalam kepemimpinan siswa dan pengelolaan organisasi.</p><div class="meta">Student Organization</div></article>
+          <article class="card"><div class="number">05 / ADVOCACY</div><h3>Youth Project Director</h3><p>Terlibat dalam inisiatif pengendalian tembakau dan advokasi kepemudaan di DKI Jakarta.</p><div class="meta">Tobacco Control Warrior DKI</div></article>
+          <article class="card"><div class="number">06 / COMMUNITY</div><h3>Community Officer & Relation Executive</h3><p>Mendukung pengembangan komunitas dan relasi dalam ekosistem pemberdayaan pemuda.</p><div class="meta">Muda Berdaya</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">03 — Project Repository</div>
+          <h2>Ideas, initiatives, and execution.</h2>
+          <p class="lead">Kumpulan inisiatif dan proyek yang menjadi bagian dari perjalanan saya. Pilih proyek untuk membuka dokumentasi lebih lanjut saat arsipnya tersedia.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="number">SCHOLARSHIP · 2026</div><h3>MNCU Future Leader Scholarship 3.0</h3><p>Pengelolaan proyek beasiswa dan pengembangan calon pemimpin masa depan di MNC University.</p><div class="meta">Project Director</div></article>
+          <article class="card"><div class="number">EDUCATION · 2027</div><h3>TAG Safe School</h3><p>Inisiatif percontohan nasional untuk membangun lingkungan pendidikan yang aman dan bebas perundungan.</p><div class="meta">National Pilot Project</div></article>
+          <article class="card"><div class="number">YOUTH · 2026</div><h3>Muda Bergema</h3><p>Ruang partisipasi dan pengembangan kapasitas pemuda melalui dialog dan kolaborasi.</p><div class="meta">The Arete Generation</div></article>
+          <article class="card"><div class="number">LEADERSHIP</div><h3>Youth Mental Empowerment Summit</h3><p>Inisiatif pengembangan kapasitas dan kepemimpinan generasi muda.</p><div class="meta">YMES</div></article>
+          <article class="card"><div class="number">ADVOCACY</div><h3>Jakarta Youth Advocacy Academy</h3><p>Inisiatif pembelajaran advokasi dan partisipasi pemuda.</p><div class="meta">JYAA</div></article>
+          <article class="card"><div class="number">ENVIRONMENT</div><h3>Climate Action League</h3><p>Kolaborasi dan aksi lingkungan yang melibatkan komunitas serta sekolah.</p><div class="meta">Youth Climate Action</div></article>
+          <article class="card"><div class="number">PARTNERSHIP</div><h3>GATE Experience</h3><p>Government and Corporate Awareness Tour Experience untuk memperluas wawasan dan jejaring pemuda.</p><div class="meta">GATE</div></article>
+          <article class="card"><div class="number">CHILD RIGHTS</div><h3>World Children's Day</h3><p>Ruang dialog mengenai pemenuhan hak anak dan upaya pencegahan kekerasan.</p><div class="meta">Advocacy & Awareness</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="insight" id="journey">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">04 — Journey & Philosophy</div>
+          <h2>A journey shaped by responsibility.</h2>
+          <p class="lead">Perjalanan kepemimpinan adalah proses belajar yang terus berkembang.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item"><small>Student Leadership</small><h3>OSIS SMAN 20 Jakarta</h3><p>Memulai pengalaman mengelola organisasi dan menggerakkan kegiatan siswa.</p></div>
+          <div class="timeline-item"><small>Youth Participation</small><h3>Forum Anak DKI Jakarta</h3><p>Mengembangkan perspektif tentang partisipasi, representasi, dan isu anak.</p></div>
+          <div class="timeline-item"><small>Community & Advocacy</small><h3>Pengembangan inisiatif kepemudaan</h3><p>Terlibat dalam program komunitas, advokasi, dan kolaborasi lintas pemangku kepentingan.</p></div>
+          <div class="timeline-item"><small>University & Organization Building</small><h3>MNC University & The Arete Generation</h3><p>Membangun program, kemitraan, dan ruang pengembangan generasi muda.</p></div>
+        </div>
+        <div class="insight-box"><p>“Leadership is not defined by the title you hold, but by the value you create and the people you empower.”</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">05 — Contact</div>
+          <h2>Let's build something meaningful.</h2>
+          <p class="lead">Terbuka untuk kolaborasi, diskusi, kemitraan, dan kesempatan yang sejalan dengan pengembangan generasi muda serta dampak sosial.</p>
+        </div>
+        <div class="contact-list">
+          <a class="contact-link" href="mailto:your.email@example.com"><span>Email</span>your.email@example.com</a>
+          <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener"><span>LinkedIn</span>Tambahkan profil LinkedIn</a>
+          <a class="contact-link" href="https://www.instagram.com/" target="_blank" rel="noopener"><span>Instagram</span>Tambahkan akun Instagram</a>
+          <a class="contact-link" href="https://thearetegen.id" target="_blank" rel="noopener"><span>Organization</span>The Arete Generation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Dioniyoga Pratama. All rights reserved.</span>
+      <span>Build to Become, <span class="gold">Born to Impact.</span></span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll(".nav-links a").forEach(link => link.addEventListener("click", () => document.querySelector(".nav-links").classList.remove("open")));
+  </script>
+</body>
+</html>
